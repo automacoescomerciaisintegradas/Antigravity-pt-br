@@ -3,7 +3,7 @@
     "displayName": "Portuguese (Brazil) Language Pack for Antigravity",
     "description": "Language pack extension for Portuguese (Brazil)",
     "version": "1.0.0",
-    "publisher": "ai-dev-2024",
+    "publisher": "automacoescomerciaisintegradas",
     "engines": {
         "vscode": "^1.70.0"
     },

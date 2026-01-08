@@ -35,4 +35,6 @@ Exemplo de configuração:
 - `auto-all-Antigravity: Settings`
 
 ---
-Desenvolvido por ai-dev-2024
+## Desenvolvido por
+Automações Comerciais Integradas! ⚙️ - contato@automacoescomerciais.com.br
+© 2025 Automações Comerciais Integradas. Todos os direitos reservados.

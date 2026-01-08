@@ -14,7 +14,7 @@ interface AntigravityConfig {
 }
 
 export function activate(context: vscode.ExtensionContext) {
-    console.log('Congratulations, your extension "auto-all-antigravity" is now active!');
+    console.log('Parabéns, sua extensão "auto-all-antigravity" está ativa!');
 
     // Create Status Bar Item
     myStatusBarItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 100);
@@ -26,7 +26,7 @@ export function activate(context: vscode.ExtensionContext) {
     context.subscriptions.push(vscode.commands.registerCommand('auto-all-antigravity.toggleOnOff', () => {
         isOn = !isOn;
         updateStatusBar();
-        vscode.window.showInformationMessage(`Auto-All Antigravity: ${isOn ? 'ACTIVATED' : 'DEACTIVATED'}`);
+        vscode.window.showInformationMessage(`Auto-All Antigravity: ${isOn ? 'ATIVADO' : 'DESATIVADO'}`);
         if (isOn) {
             checkAndLoadConfig();
         }
@@ -36,7 +36,7 @@ export function activate(context: vscode.ExtensionContext) {
     context.subscriptions.push(vscode.commands.registerCommand('auto-all-antigravity.toggleMultiTab', () => {
         isMultiTab = !isMultiTab;
         updateStatusBar();
-        vscode.window.showInformationMessage(`Auto-All Antigravity: Multi-Tab Mode ${isMultiTab ? 'ON' : 'OFF'}`);
+        vscode.window.showInformationMessage(`Auto-All Antigravity: Modo Multi-Tab ${isMultiTab ? 'LIGADO' : 'DESLIGADO'}`);
     }));
 
     // Command: Settings (Impact Panel)
@@ -50,9 +50,9 @@ export function activate(context: vscode.ExtensionContext) {
 
 function updateStatusBar() {
     const icon = isOn ? '$(rocket)' : '$(circle-slash)';
-    const text = `Antigravity: ${isOn ? 'ON' : 'OFF'} | ${isMultiTab ? 'Multi' : 'Single'}`;
+    const text = `Antigravity: ${isOn ? 'LIGADO' : 'DESLIGADO'} | ${isMultiTab ? 'Multi' : 'Simples'}`;
     myStatusBarItem.text = `${icon} ${text}`;
-    myStatusBarItem.tooltip = "Click to open settings";
+    myStatusBarItem.tooltip = "Clique para abrir as configurações";
     myStatusBarItem.command = 'auto-all-antigravity.openSettings';
 
     if (isOn) {
@@ -70,14 +70,14 @@ function checkAndLoadConfig() {
         if (fs.existsSync(configPath)) {
             const configContent = fs.readFileSync(configPath, 'utf8');
             const config: AntigravityConfig = JSON.parse(configContent);
-            console.log('Antigravity Config Loaded:', config);
+            console.log('Configuração do Antigravity Carregada:', config);
             // Here you would functionally use the config
             // For now we just acknowledge it
         } else {
-            console.log('Antigravity config not found at:', configPath);
+            console.log('Configuração do Antigravity não encontrada em:', configPath);
         }
     } catch (error) {
-        console.error('Error loading Antigravity config:', error);
+        console.error('Erro ao carregar configuração do Antigravity:', error);
     }
 }
 
@@ -96,7 +96,7 @@ function createImpactPanel(context: vscode.ExtensionContext) {
 
 function getWebviewContent() {
     return `<!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">

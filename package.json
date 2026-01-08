@@ -3,7 +3,7 @@
     "displayName": "Auto All Antigravity",
     "description": "Automação avançada e compatibilidade com Antigravity Manager",
     "version": "1.0.11",
-    "publisher": "ai-dev-2024",
+    "publisher": "automacoescomerciaisintegradas",
     "engines": {
         "vscode": "^1.80.0"
     },
