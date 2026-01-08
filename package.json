@@ -1,0 +1,61 @@
+{
+    "name": "auto-all-antigravity",
+    "displayName": "Auto All Antigravity",
+    "description": "Automação avançada e compatibilidade com Antigravity Manager",
+    "version": "1.0.11",
+    "publisher": "ai-dev-2024",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/automacoescomerciaisintegradas/auto-all-antigravity"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./dist/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "auto-all-antigravity.toggleOnOff",
+                "title": "auto-all-Antigravity: Toggle ON/OFF"
+            },
+            {
+                "command": "auto-all-antigravity.toggleMultiTab",
+                "title": "auto-all-Antigravity: Toggle Multi-Tab Mode"
+            },
+            {
+                "command": "auto-all-antigravity.openSettings",
+                "title": "auto-all-Antigravity: Settings"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run package",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "package": "webpack --mode production --devtool hidden-source-map",
+        "compile-tests": "tsc -p . --outDir out",
+        "watch-tests": "tsc -p . -w --outDir out",
+        "pretest": "npm run compile-tests && npm run compile && npm run lint",
+        "lint": "eslint src --ext ts",
+        "test": "node ./out/test/runTest.js"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.80.0",
+        "@types/glob": "^8.1.0",
+        "@types/node": "20.2.5",
+        "@typescript-eslint/eslint-plugin": "^5.59.8",
+        "@typescript-eslint/parser": "^5.59.8",
+        "eslint": "^8.41.0",
+        "glob": "^8.1.0",
+        "ts-loader": "^9.4.3",
+        "typescript": "^5.1.3",
+        "webpack": "^5.85.0",
+        "webpack-cli": "^5.1.1"
+    }
+}
