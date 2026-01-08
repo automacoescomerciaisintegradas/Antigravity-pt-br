@@ -3,7 +3,11 @@
     "displayName": "Portuguese (Brazil) Language Pack for Antigravity",
     "description": "Language pack extension for Portuguese (Brazil)",
     "version": "1.0.0",
-    "publisher": "automacoescomerciaisintegradas",
+    "publisher": "automacoes-comerciais",
+    "author": {
+        "name": "Automações Comerciais Integradas",
+        "email": "contato@automacoescomerciais.com.br"
+    },
     "engines": {
         "vscode": "^1.70.0"
     },
